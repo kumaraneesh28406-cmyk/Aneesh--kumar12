@@ -1,0 +1,3 @@
+  <input method="post" asp-page-handler="Delete" asp-route-id="@book.Id" style="display:inline;">
+                                <button type="submit" class="btn btn-danger">Delete</button>
+                           </input>
